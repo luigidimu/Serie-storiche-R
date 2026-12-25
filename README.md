@@ -30,4 +30,4 @@ Serve R con i pacchetti `forecast` e `tseries`. I dati sono già dentro R.
 Rscript analisi-arima-airpassengers.R
 ```
 
-Licenza MIT.
+Il progetto è del 2025; a dicembre 2026 l'ho rivisto con un agente AI (Claude). Licenza MIT.
